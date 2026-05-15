@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<body>
+
+    <!-- Contenu de la page de contact -->
+    <h1>Contact</h1>
+
+    <!-- Formulaire de contact -->
+    <p>Pour me contacter, veuillez remplir le formulaire ci-dessous :</p>
+    <fieldset>
+        <legend>Formulaire de contact</legend>
+         <form action="submit_contact.html" method="post">
+        <label for="name">Nom * :</label><br>
+        <input type="text" id="name" name="name" required placeholder="Votre nom"><br>
+
+        <label for="email">Email * :</label><br>
+        <input type="email" id="email" name="email" required placeholder="madoche@gmail.com"><br>
+            <!--Partie pour les messages-->
+        <label for="message">Message :</label><br>
+        <textarea id="message" name="message" required placeholder="Je vous contacte pour ..."></textarea><br>
+
+        <label for="dispo">Disponibilité</label>
+        <input type="checkbox" name="dispo" id="dispo">
+
+        <label for="sujet">Sujet :</label>
+        <select name="sujet" id="sujet">
+            <option value="general">Question générale</option>
+            <option value="feedback">Feedback</option>
+            <option value="collaboration">Collaboration</option>
+        </select><br><br>
+
+        <label for="Options">Options :</label><br>
+
+            <input type="checkbox" id="newsletter" name="options">
+            <label for="newsletter"> Recevoir la newsletter </label>
+
+            <input type="checkbox" id="copie" name="options">
+            <label for="copie"> Accepter les conditions d'utilisation </label><br>
+
+                <!-- Partie pour les boutons radio -->
+        <button type="submit">Envoyer</button>
+    </form>
+    </fieldset>
+
+        <!-- Coordonnées de contact -->
+        <p>Vous pouvez également me contacter par email à l'adresse suivante : <a href="mailto:leveillefabrice000@gmail.com">leveillefabrice000@gmail.com</a></p>
+
+        <!-- Coordonnées de contact -->
+        <p>Mon numéro de téléphone :</p>
+        <a href="tel: +509 33323836">+509 33323836</a>
+
+    
+   
+    <p><a href="index.html">Retour à l'accueil</a></p>
+</body>
+</html>

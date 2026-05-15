@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Formation</title>
+</head>
+<body>
+    <!-- Contenu de la page d'inscription à la formation -->
+
+    <h1>Formulaire d'inscription</h1>
+    <fieldset>
+        <legend>Information personelles</legend>
+        <form action="">
+            <label for="civil">Civilité *</label><br>
+            <select name="civil" id="civil" required>
+                <optgroup label="Civilité">
+                    <option value="">--Choisissez --</option>
+                    <option value="M">M</option>
+                    <option value="Mme">Mme</option>
+                    <option value="Autre">Autre</option>
+                </optgroup>
+            </select><br><br>
+            
+            <label for="nom">Nom *</label><br>
+            <input type="text" id="nom" minlength="2" required placeholder="Entrez votre nom" maxlength="12"><br><br>
+
+            <label for="prenom">Prenom *</label><br>
+            <input type="text" id="prenom" minlength="2" maxlength="20" required placeholder="Entrez votre prénom"><br> <br>
+
+            <label for="date">Date de naissance *</label><br>
+            <input type="date" name="" id="date" title="Né avant 01/01/2008" required max="2008-01-01">
+
+        </form>
+    </fieldset>
+
+    <!-- Coordonnées et formation -->
+    <fieldset>
+        <legend>Coordonnées</legend>
+        <form action="">
+            <label for="email">Email *</label><br>
+            <input type="email" id="email" required placeholder="Entrez votre adresse email"><br><br>
+
+            <label for="tel">Téléphone *</label><br>
+            <input type="tel" id="tel" pattern="+509[0-9]{9}" required placeholder="+509XXXXXXXXX" title="Utillisez le format +509xxxxxxxx"><br><br>
+
+            <label for="ville">Ville *</label>
+            <input type="text" id="ville" required placeholder="Entrez votre ville"><br><br>
+
+            <label for="pays">Pays *</label>
+            <select name="pays" id="pays" required>
+                <optgroup label="Pays">
+                    <option value="">--Choisissez --</option>
+                    <option value="haiti" selected>Haiti</option>
+                    <option value="etats Unis">Etats Unis</option>
+                    <option value="france">France</option>
+                    <option value="canada">Canada</option>
+                    <option value="martinique">Martinique</option>
+                </optgroup>
+             
+              
+            </select>
+        </form>
+    </fieldset>
+
+    <!-- Formation et options -->
+    <fieldset>
+        <legend>Formation</legend>
+        <form action="" method="post">
+            <label for="formation">Formation *</label>
+            <select name="formation" id="formation" required>
+                <optgroup label="Formations">
+                    <option value="">--Choisissez --</option>
+                    <option value="html/css">HTML/CSS</option>
+                    <option value="js">Javascript</option>
+                    <option value="react">React</option>
+                    <option value="pack">Pack Complet</option>
+                </optgroup>
+            </select><br><br>
+
+           
+
+            <label for="niveau">Niveau actuel *</label><br>
+            <!-- Utilisation de boutons radio pour le niveau de compétence -->
+            <label for="debutant">Débutant</label>
+            <input type="radio" name="niveau" id="debutant" required>
+            <label for="intermediaire">Intermédiaire</label>
+            <input type="radio" name="niveau" id="intermediaire" 1required>
+            <label for="avance">Avancé</label>
+            <input type="radio" name="niveau" id="avance"><br><br>
+
+            <label for="datesouhaite">Date souhaitée *</label>
+            <input type="date" name="datesouhaite" id="datesouhaite" required><br><br>
+
+            <label for="motivation">Motivation</label><br>
+            <textarea name="motivation" id="motivation" placeholder="Expliquez pourquoi vous souhaitez suivre cette formation" required rows="10" maxlength="500"></textarea>
+        </form>
+    </fieldset>
+
+    <!-- Options et validation -->
+    <fieldset>
+        <legend>Options</legend>
+        <form action="">
+            <label for="modalite">Modalité *</label>
+            <select name="modalite" id="modalite" required>
+                <option value="">--Choisissez --</option>
+                <option value="presentielle">Présentielle</option>
+                <option value="en ligne">En ligne</option>
+                <option value="hybride">Hybride</option>
+            </select><br><br>
+            <!-- Utilisation de cases à cocher pour les disponibilités -->
+            <label for="horaire">Horaires</label>
+            <input type="checkbox" name="horaire" id="horaire" value="matin">
+            <label for="horaire">Matin</label>
+            <input type="checkbox" name="horaire" id="horaire" value="apres-midi">
+            <label for="horaire">Après-midi</label> 
+            <input type="checkbox" name="soir" id="soir" value="soir">
+            <label for="soir">Soir</label><br><br>
+
+            <label for="newsletter">Recevoir la newsletter</label>
+            <input type="checkbox" name="newsletter" id="newsletter" value="oui">
+        </form>
+    </fieldset>
+
+    <fieldset>
+        <legend>Validation</legend>
+        <form action="">
+            <label for="condition">J'accepte les conditions generales *</label><br><br>
+            <input type="checkbox" name="condition" id="condition" required>
+            <!-- Utilisation de boutons pour valider l'inscription -->
+            <input type="submit" value="Valider l'inscription">
+            <input type="reset" value="Effacer">
+        </form>
+    </fieldset>
+
+
+</body>
+</html>
